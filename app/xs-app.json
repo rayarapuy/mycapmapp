@@ -1,0 +1,23 @@
+{
+    "welcomeFile": "managepo/webapp/index.html",
+    "authenticationMethod": "route",
+    "routes": [
+        {
+            "source": "^/managepo/webapp(.*)",
+            "target": "$1",
+            "localDir": "managepo/webapp",
+            "authenticationType": "xsuaa"
+        },
+        {
+            "source": "^/webapp/(.*)",
+            "target": "$1",
+            "localDir": "webapp/",
+            "authenticationType": "xsuaa"
+        },
+        {
+            "source": "^/(.*)$",
+            "destination": "srv-api",
+            "authenticationType": "xsuaa"
+        }
+    ]
+}

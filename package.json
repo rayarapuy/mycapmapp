@@ -1,0 +1,79 @@
+{
+  "name": "mycapmapp",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4",
+    "@ui5/cli": "^4.0.52",
+    "express": "5.2.1"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-foriapp": "cds watch --open com.pos.foriapp/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-managepo": "cds watch --open ats.pos.managepo/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "db": {
+        "[development]": {
+          "kind": "sqlite",
+          "credentials": {
+            "url": "db.sqlite"
+          }
+        },
+        "[hybrid]": {
+          "kind": "hana"
+        },
+        "[production]": {
+          "kind": "hana"
+        }
+      },
+      "auth": {
+        "[hybrid]": {
+          "strategy": "mocked"
+        },
+        "[development]": {
+          "strategy": "mocked",
+          "users": {
+            "yaswanth": {
+              "roles": [
+                "Viewer"
+              ],
+              "userAttributes": {
+                "bankName": [
+                  "My Bank of San Francisco"
+                ]
+              }
+            },
+            "Babu": {
+              "roles": [
+                "Editor"
+              ],
+              "userAttributes": {
+                "Country": [
+                  "US"
+                ]
+              }
+            }
+          }
+        },
+        "[production]": {
+          "kind": "xsuaa"
+        }
+      }
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/managepo"
+  ]
+}

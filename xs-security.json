@@ -1,0 +1,78 @@
+{
+  "xsappname": "mycapmapp",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Edit",
+      "description": "edit"
+    },
+    {
+      "name": "$XSAPPNAME.Delete",
+      "description": "delete",
+      "granted-apps": [
+        "$XSAPPNAME(application,business-partner)"
+      ]
+    },
+    {
+      "name": "$XSAPPNAME.Boost",
+      "description": "boost"
+    },
+    {
+      "name": "$XSAPPNAME.Viewer",
+      "description": "Viewer"
+    },
+    {
+      "name": "$XSAPPNAME.Editor",
+      "description": "Editor"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Country",
+      "description": "Country",
+      "valueType": "string"
+    },
+    {
+      "name": "bankName",
+      "description": "Bank Name of Employee",
+      "valueType": "string"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "Viewer",
+      "description": "View all",
+      "default-role-name": "Viewer: Authorized to Read All Employees",
+      "scope-references": [
+        "$XSAPPNAME.Viewer"
+      ],
+      "attribute-references": [
+        {
+          "name": "bankName",
+          "default-values": []
+        }
+      ]
+    },
+    {
+      "name": "Editor",
+      "description": "Edit and boost the purchase Order",
+      "scope-references": [
+        "$XSAPPNAME.Edit",
+        "$XSAPPNAME.Boost"
+      ]
+    }
+  ],
+  "authorities": [
+    "$ACCEPT_GRANTED_AUTHORITIES"
+  ],
+  "oauth2-configuration": {
+    "token-validity": 900,
+    "redirect-uris": [
+      "https://*.cfapps.ap21.hana.ondemand.com/login/callback"
+    ],
+    "credential-types": [
+      "binding-secret",
+      "x509"
+    ]
+  },
+  "xsenableasyncservice": "true"
+}

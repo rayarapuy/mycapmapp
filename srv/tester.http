@@ -1,0 +1,84 @@
+###Get the service document
+http://localhost:4004/odata/v4/CatalogService
+Authorization: Basic yaswanth:
+
+
+###Get call to show metadata
+http://localhost:4004/odata/v4/CatalogService/$metadata
+
+###Get call to show all employees data
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJqaWQiOiJTVE91MU0wcVRhVkhKU0ZhUHJHelcxYjdNZUlSa1dOMC9PUm11K1R2VzE0PSIsImFsZyI6IlJTMjU2Iiwiamt1IjoiaHR0cHM6Ly85YTkxNzhlNXRyaWFsLmF1dGhlbnRpY2F0aW9uLmFwMjEuaGFuYS5vbmRlbWFuZC5jb20vdG9rZW5fa2V5cyIsImtpZCI6ImRlZmF1bHQtand0LWtleS02YTYxODFlNGFjIn0.eyJzdWIiOiJjM2NhMWE1OS0xY2U4LTQ2MjktOTA1OC1mNmE2ODUxOTU5N2MiLCJ4cy51c2VyLmF0dHJpYnV0ZXMiOnsiYmFua05hbWUiOlsiTXkgQmFuayBvZiBTYW4gRnJhbmNpc2NvIl19LCJ1c2VyX25hbWUiOiJyYXlhcmFwdXlAZ21haWwuY29tIiwib3JpZ2luIjoic2FwLmRlZmF1bHQiLCJpc3MiOiJodHRwczovLzlhOTE3OGU1dHJpYWwuYXV0aGVudGljYXRpb24uYXAyMS5oYW5hLm9uZGVtYW5kLmNvbS9vYXV0aC90b2tlbiIsInhzLnN5c3RlbS5hdHRyaWJ1dGVzIjp7InhzLnJvbGVjb2xsZWN0aW9ucyI6WyJTQVAgSEFOQSBDbG91ZCBWaWV3ZXIiLCJTQVAgSEFOQSBDbG91ZCBBZG1pbmlzdHJhdG9yIiwiU0FQIEhBTkEgQ2xvdWQgRGF0YSBQdWJsaXNoZXIgVmlld2VyIiwiU0FQIEhBTkEgQ2xvdWQgRGF0YSBQdWJsaXNoZXIgQWRtaW5pc3RyYXRvciIsIkJ1c2luZXNzX0FwcGxpY2F0aW9uX1N0dWRpb19EZXZlbG9wZXIiLCJDbG91ZCBDb25uZWN0b3IgQWRtaW5pc3RyYXRvciIsIm15Y2FwbWFwcF9yb2xlIiwiQXV0b21hdGlvblBpbG90X0FkbWluX1dpdGhfR2VuQUkiLCJEZXN0aW5hdGlvbiBBZG1pbmlzdHJhdG9yIiwiQXV0b21hdGlvblBpbG90X0RldmVsb3BlciIsIkJ1c2luZXNzX0FwcGxpY2F0aW9uX1N0dWRpb19FeHRlbnNpb25fRGVwbG95ZXIiLCJBdXRvbWF0aW9uUGlsb3RfRGV2ZWxvcGVyX1dpdGhfR2VuQUkiLCJCdXNpbmVzc19BcHBsaWNhdGlvbl9TdHVkaW9fQWRtaW5pc3RyYXRvciIsIlN1YmFjY291bnQgQWRtaW5pc3RyYXRvciIsIkNvbm5lY3Rpdml0eSBhbmQgRGVzdGluYXRpb24gQWRtaW5pc3RyYXRvciIsIlNBUCBIQU5BIENsb3VkIFNlY3VyaXR5IEFkbWluaXN0cmF0b3IiLCJBdXRvbWF0aW9uUGlsb3RfQWRtaW4iXX0sImNsaWVudF9pZCI6InNiLW15Y2FwbWFwcC05YTkxNzhlNXRyaWFsLWRldiF0MTE4OTg3IiwiZXh0X2F0dHIiOnsiZW5oYW5jZXIiOiJYU1VBQSIsInN1YmFjY291bnRpZCI6ImRhMzNlZjM5LWM1ZGItNGUxOS04ZjU0LTdhYWFlZGMwOGU4MSIsInpkbiI6IjlhOTE3OGU1dHJpYWwifSwidXNlcl91dWlkIjoiYWVjZmQwODYtZjg1NS00ZGRkLWFkZjUtNDRkMDg2MjgzZjhiIiwiemlkIjoiZGEzM2VmMzktYzVkYi00ZTE5LThmNTQtN2FhYWVkYzA4ZTgxIiwiZ3JhbnRfdHlwZSI6InBhc3N3b3JkIiwiYXpwIjoic2ItbXljYXBtYXBwLTlhOTE3OGU1dHJpYWwtZGV2IXQxMTg5ODciLCJzY29wZSI6WyJteWNhcG1hcHAtOWE5MTc4ZTV0cmlhbC1kZXYhdDExODk4Ny5Cb29zdCIsIm15Y2FwbWFwcC05YTkxNzhlNXRyaWFsLWRldiF0MTE4OTg3LlZpZXdlciIsIm9wZW5pZCIsIm15Y2FwbWFwcC05YTkxNzhlNXRyaWFsLWRldiF0MTE4OTg3LkVkaXQiXSwiYXV0aF90aW1lIjoxNzc3NDUyOTQxLCJleHAiOjE3Nzc0NTUxNjAsImlhdCI6MTc3NzQ1NDI2MCwianRpIjoiNTUxNGRmY2YzOGQxNDFiM2JiNzZkYjY1NzY4NDM1N2MiLCJlbWFpbCI6InJheWFyYXB1eUBnbWFpbC5jb20iLCJyZXZvY2FibGUiOnRydWUsImdpdmVuX25hbWUiOiJZQVNXQU5USCBCQUJVIiwiYXVkIjpbInNiLW15Y2FwbWFwcC05YTkxNzhlNXRyaWFsLWRldiF0MTE4OTg3IiwibXljYXBtYXBwLTlhOTE3OGU1dHJpYWwtZGV2IXQxMTg5ODciLCJvcGVuaWQiXSwidXNlcl9pZCI6ImMzY2ExYTU5LTFjZTgtNDYyOS05MDU4LWY2YTY4NTE5NTk3YyIsImZhbWlseV9uYW1lIjoiUkFZQVJBUFUiLCJyZXZfc2lnIjoiNzZlZmM3NTYiLCJjaWQiOiJzYi1teWNhcG1hcHAtOWE5MTc4ZTV0cmlhbC1kZXYhdDExODk4NyJ9.SDEtYjgoQ0ofOUpEv-EV49HU9qaG4BLdsyncTpm1bW8hkLeCEIWb5idXp7IUP7rjyxxjquQ2ToU85_Qw3oeznq4Hf2LvWh0y7kTDt2dbIdqbGcKevZvnpqCi1B45trpziC5sUvbzl8sHanpRMH19rlsqxUsSl3WgzjQEXAWjzzwkt7cZM1jNTl2vX9TRyztV4Usp2_gb6kr_Y-wIysawBXRtD5I4xdKDo9n2M46cmtme9MKF5QmtHf1ayaGx2e0lmLGm1yZ4zZfFsEUe1_-REsXm5u-wngbJo4F89TnbJZ-XKCDbHBkcnciBqgXmyyyOgmRlSozwuzubeP6MLY05lA
+
+###Get the count of employees
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet/$count
+
+###Get call with pagination $TOP $SKIP
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet?$top=1&$skip=1
+
+###Get call to select few fields
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet?$select=nameFirst, nameMiddle
+
+###Get call with filtering
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet?$filter=sex eq 'M'
+
+###Get call with count and filtering
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet/$count?$filter=sex eq 'M'
+
+###Get call with pattern
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet?$filter=Contains(nameFirst,'ch')
+
+###Get call to load single employee data
+http://localhost:4004/odata/v4/CatalogService/EmployeeSet/bcfe70d0-5d9b-41cb-ba58-663e8261b0e4
+
+###Get call to create employee
+POST http://localhost:4004/odata/v4/CatalogService/EmployeeSet
+Content-Type: application/json
+
+{
+  "nameFirst": "Yash",
+  "nameMiddle": "B",
+  "nameLast": "Ray",
+  "nameInitials": null,
+  "sex": "M",
+  "language": "E",
+  "phoneNumber": null,
+  "email": "yaswanth@itelo.info",
+  "loginName": "rayarapu",
+  "Currency_code": "EUR",
+  "salaryAmount": 6725,
+  "accountNumber": "567890123",
+  "bankId": "99999888",
+  "bankName": "Deutsches Geldinstitut"
+}
+
+###Get call to update the data few fields - Patch
+ PATCH http://localhost:4004/odata/v4/CatalogService/EmployeeSet/bcfe70d0-5d9b-41cb-ba58-663e8261b0e4
+ Content-Type: application/json
+
+ {
+    "loginName": "rayarapu",
+    "email": "yaswanth@gmail.com"
+ }
+
+
+###Get call to select single product data
+http://localhost:4004/odata/v4/CatalogService/ProductSet/74867AD200E41EDBA5D8B06B26EB4052
+
+###Get products and its order data - MIXIN - lazy loading
+http://localhost:4004/odata/v4/CatalogService/ProductSet/74867AD200E41EDBA5D8B06B26EB4052/TO_Items
+
+###Get  products and its order data - MIXIN - lazy loading --Expand
+http://localhost:4004/odata/v4/CatalogService/ProductSet/74867AD200E41EDBA5D8B06B26EB4052?$expand=TO_Items
+
+
+###Call the getMostExpensiveOrder funtion to get the most expensive PO
+http://localhost:4004/odata/v4/CatalogService/getMostExpensiveOrder()
+
+###Trigger the action boost
+POST http://localhost:39413/odata/v4/CatalogService/POs/74867AD200E41EDBA5D8B0C98DC82052/CatalogService.boost
+Content-Type: application/json
+
+{}
+
+
